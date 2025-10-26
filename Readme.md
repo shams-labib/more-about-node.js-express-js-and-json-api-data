@@ -1,0 +1,3 @@
+1. so ekhane ekta important bisoy holo, server jeta ami express js diye banabo, and ei express js ta holo node js er opur banano ekta framework!
+2. so ekhon jokhon ami express js diye ekta server banabo, ekhane asole server as a real life example hisebe : ekta resturant er client hisebe kaj korbe, mane client ja kisu order korbe, server jeta database theke ene client ke dibe!
+3. and client ke je sajiye guciye like ekta plate, tarpor camos, tarpor panir glass etc. dibe eta muloto js e json sei kaj ta korbe, json database theke datake sajiye guciye, client er kache dekhabe, example: {name: "shams", roll: 48, age : 23} etc, evabe!
